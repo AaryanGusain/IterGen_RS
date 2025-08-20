@@ -1,0 +1,26 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.21.0,<5.0.0
+tokenizers>=0.13.0
+accelerate>=0.20.0
+safetensors>=0.3.0
+
+# Grammar parsing (for IterGen)
+lark>=1.1.0
+
+# Hugging Face ecosystem
+huggingface-hub>=0.15.0
+
+# Environment management
+python-dotenv>=0.19.0
+
+# Utilities
+numpy>=1.21.0
+tqdm>=4.64.0
+
+# Development and debugging
+ipython
+jupyter
+
+# Optional: for better performance
+torch-audio  # if needed for some models
